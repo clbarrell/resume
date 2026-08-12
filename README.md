@@ -30,7 +30,7 @@ pnpm build    # production build
 pnpm package  # build a signed-less .dmg/.zip into release/
 ```
 
-See `CLAUDE.md` for architecture notes and `.impeccable.md` for design constraints.
+See `CLAUDE.md` for architecture notes, `.impeccable.md` for design constraints, and `RELEASING.md` for the release process.
 
 ## License
 
